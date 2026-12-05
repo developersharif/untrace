@@ -127,3 +127,9 @@ NEW TOKEN  breakpoints — 560px / 768px / 900px
 `src/lib/clean.js` contains one literal hex, `JPEG_MATTE = "#FFFFFF"`. That is
 image data written to a canvas, not interface styling, so it is intentionally
 not a token.
+
+`src/assets/demo-photo.svg` is the landscape photograph shown in the hero
+explainer (`src/lib/HeroDemo.svelte`). It is an image asset loaded through
+`<img>`, so its own colours, gradients and filters are picture content, not
+interface styling, and the token rules do not apply inside it. Everything the
+component draws around and over it uses tokens only.
